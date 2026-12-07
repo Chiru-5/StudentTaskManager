@@ -4,21 +4,6 @@ Student Task Manager is an Android application built using Kotlin, Jetpack Compo
 
 ---
 
-## Application Screenshots
-
-| Login & Authentication | Home Dashboard |
-|---|---|
-| <img src="https://raw.githubusercontent.com/Chiru-5/StudentTaskManager/main/docs/screenshots/01_login_screen.png" width="320" /> | <img src="https://raw.githubusercontent.com/Chiru-5/StudentTaskManager/main/docs/screenshots/02_home_dashboard.png" width="320" /> |
-
-| Tasks List & Filters | Create Task Form |
-|---|---|
-| <img src="https://raw.githubusercontent.com/Chiru-5/StudentTaskManager/main/docs/screenshots/03_tasks_list.png" width="320" /> | <img src="https://raw.githubusercontent.com/Chiru-5/StudentTaskManager/main/docs/screenshots/04_add_task_form.png" width="320" /> |
-
-| Student Profile & Stats |
-|---|
-| <img src="https://raw.githubusercontent.com/Chiru-5/StudentTaskManager/main/docs/screenshots/05_student_profile.png" width="320" /> |
-
----
 
 ## Architecture Diagram
 
